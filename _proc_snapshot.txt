@@ -1,0 +1,158 @@
+11660 chrome.exe 245.8MB start=12-25 10:29:11 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --remote-debugging-port=9224 --user-data-dir=C:\1\browser-acc2 --no-first-run --no-default-browser-check --start-minimized https://x.com
+23264 chrome.exe 402.9MB start=12-25 10:29:12 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=7 --launch-time-ticks=713714271152 --metrics-shmem-handle=3784,i,4616885676572630774,5268427958454536626,1572864 --field-trial-handle=2012,i,18434074593015645507,15149708524480886405,2621
+34232 chrome.exe 62.9MB start=12-25 10:29:12 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --top-chrome-webui --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --launch-time-ticks=713714269454 --metrics-shmem-handle=3648,i,11527425482263486984,12318109793718777670,1572864 --field-trial-handle=2012,i,18434074593015645507,1514
+21704 chrome.exe 369.5MB start=12-25 10:29:22 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=12 --launch-time-ticks=713724476507 --metrics-shmem-handle=6508,i,14825999211644971886,4705389278334031818,1572864 --field-trial-handle=2012,i,18434074593015645507,15149708524480886405,26
+28240 chrome.exe 129.0MB start=12-26 00:03:18 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=307 --launch-time-ticks=762560680964 --metrics-shmem-handle=9840,i,16721354262146675610,7531411341844560310,1572864 --field-trial-handle=2012,i,18434074593015645507,15149708524480886405,2
+8908 chrome.exe 78.2MB start=12-26 00:05:49 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=316 --launch-time-ticks=762712379060 --metrics-shmem-handle=8184,i,1572537791237022810,9359952575042597501,1572864 --field-trial-handle=2012,i,18434074593015645507,15149708524480886405,26
+40016 chrome.exe 128.5MB start=12-27 01:05:09 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=400 --launch-time-ticks=852671526150 --metrics-shmem-handle=8588,i,17903254801615703818,15812572729593659272,1572864 --field-trial-handle=2012,i,18434074593015645507,15149708524480886405,
+40532 chrome.exe 163.9MB start=12-27 01:13:01 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=410 --launch-time-ticks=853144378902 --metrics-shmem-handle=12108,i,16743084843853130943,18308788643346975216,1572864 --field-trial-handle=2012,i,18434074593015645507,15149708524480886405
+6584 chrome.exe 171.9MB start=12-27 15:28:39 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=435 --launch-time-ticks=904481985595 --metrics-shmem-handle=7632,i,191688191329268051,15248584831996913986,1572864 --field-trial-handle=2012,i,18434074593015645507,15149708524480886405,26
+10836 chrome.exe 81.6MB start=12-27 15:28:45 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=436 --launch-time-ticks=904488335487 --metrics-shmem-handle=11224,i,6476890972812125555,2804374817369085717,1572864 --field-trial-handle=2012,i,18434074593015645507,15149708524480886405,2
+8088 chrome.exe 25.1MB start=12-28 23:54:52 cwd=C:\Program Files\Google\Chrome\Application\159.0.8154.113
+  C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=476 --launch-time-ticks=1021254406938 --metrics-shmem-handle=10032,i,17410154422194955446,9571641584627914672,1572864 --field-trial-handle=2012,i,18434074593015645507,15149708524480886405
+9536 cloudflared.exe 36.6MB start=12-17 04:14:52 cwd=
+  
+10724 cloudflared.exe 17.1MB start=12-27 17:07:11 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\cloudflared\cloudflared.exe tunnel --protocol http2 --url http://127.0.0.1:8814 --no-autoupdate
+16040 node.exe 32.7MB start=12-17 08:15:18 cwd=C:\1\Instagram\agent
+  node C:\1\Instagram\agent\scripts\web-console.js
+27448 node.exe 37.0MB start=12-24 17:45:00 cwd=C:\1\NEW-PRO\radar\mason_chat
+  node --use-env-proxy C:\1\NEW-PRO\radar\mason_chat\server.js
+3620 node.exe 48.2MB start=12-28 13:02:26 cwd=c:\1\Instagram
+  C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y @agentclientprotocol/claude-agent-acp@0.120.1
+31864 node.exe 48.1MB start=12-28 13:02:26 cwd=c:\1\Instagram
+  C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y @minimax-ai/code-acp@0.9.2 acp
+19344 node.exe 53.2MB start=12-28 13:02:36 cwd=c:\1\Instagram
+  node C:\Users\HID\AppData\Local\npm-cache\_npx\a5ee9a0457ed0d56\node_modules\.bin\\..\@agentclientprotocol\claude-agent-acp\dist\index.js
+28816 node.exe 86.5MB start=12-28 13:02:36 cwd=c:\1\Instagram
+  C:\Program Files\nodejs\node.exe C:\Users\HID\.minimax-code\acp-releases\minimax-ai__code@0.9.2-abi147\node_modules\@minimax-ai\code\cli.js acp
+34144 node.exe 46.3MB start=12-28 13:02:36 cwd=c:\1\Instagram
+  node C:\Users\HID\AppData\Local\npm-cache\_npx\ed6e1e60a52c0371\node_modules\.bin\\..\@minimax-ai\code-acp\acp.js acp
+13640 node.exe 52.2MB start=12-28 13:02:38 cwd=c:\1\Instagram
+  C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y imap-mcp-server
+32812 node.exe 52.2MB start=12-28 13:02:38 cwd=c:\1\Instagram
+  C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y imap-mcp-server
+7244 node.exe 64.6MB start=12-28 13:02:42 cwd=c:\1\Instagram
+  node C:\Users\HID\AppData\Local\npm-cache\_npx\196162161df63b63\node_modules\.bin\\..\imap-mcp-server\dist\index.js
+8616 node.exe 54.8MB start=12-28 13:02:42 cwd=c:\1\Instagram
+  node C:\Users\HID\AppData\Local\npm-cache\_npx\196162161df63b63\node_modules\.bin\\..\imap-mcp-server\dist\index.js
+13480 node.exe 54.7MB start=12-29 10:01:40 cwd=C:\1\NEW-PRO\farm-ops
+  C:\Program Files\nodejs\node.exe C:\Program Files\nodejs/node_modules/npm/bin/npm-cli.js run dev
+18160 node.exe 78.6MB start=12-29 10:01:40 cwd=C:\1\NEW-PRO\farm-ops
+  node C:\1\NEW-PRO\farm-ops\node_modules\.bin\\..\vite\bin\vite.js --port 5173 --host
+40276 node.exe 109.2MB start=12-29 11:18:11 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y imap-mcp-server
+25672 node.exe 97.5MB start=12-29 11:18:14 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  node C:\Users\HID\AppData\Local\npm-cache\_npx\196162161df63b63\node_modules\.bin\\..\imap-mcp-server\dist\index.js
+19384 node.exe 109.4MB start=12-29 11:18:49 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y imap-mcp-server
+32748 node.exe 97.2MB start=12-29 11:18:52 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  node C:\Users\HID\AppData\Local\npm-cache\_npx\196162161df63b63\node_modules\.bin\\..\imap-mcp-server\dist\index.js
+8696 node.exe 110.3MB start=12-29 11:19:58 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y imap-mcp-server
+6620 node.exe 96.8MB start=12-29 11:20:02 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  node C:\Users\HID\AppData\Local\npm-cache\_npx\196162161df63b63\node_modules\.bin\\..\imap-mcp-server\dist\index.js
+38428 node.exe 180.3MB start=12-29 11:23:43 cwd=C:\1\NEW-PRO\radar\output\devin_probe
+  C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y imap-mcp-server
+22976 node.exe 112.1MB start=12-29 11:23:47 cwd=C:\1\NEW-PRO\radar\output\devin_probe
+  node C:\Users\HID\AppData\Local\npm-cache\_npx\196162161df63b63\node_modules\.bin\\..\imap-mcp-server\dist\index.js
+41896 ollama.exe 61.2MB start=12-27 12:18:30 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Ollama\ollama.exe serve
+35912 python.exe 17.2MB start=12-26 10:18:31 cwd=C:\1\NEW-PRO\output\test_lab
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\output\test_lab\status_svc_alina.py
+23488 python.exe 4.6MB start=12-27 01:14:33 cwd=C:\1\NEW-PRO\radar
+  C:\1\hive-venv\Scripts\python.exe C:\1\hive-venv\Scripts\litellm.exe --config C:\1\Instagram\agent_swarm\router_config.yaml --port 4400
+25056 python.exe 46.3MB start=12-27 01:14:33 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\hive-venv\Scripts\litellm.exe --config C:\1\Instagram\agent_swarm\router_config.yaml --port 4400
+18012 python.exe 4.1MB start=12-27 16:11:37 cwd=C:\1\NEW-PRO\tools\g2gw
+  C:\1\NEW-PRO\venvs\g2gw\Scripts\python.exe -u C:\1\NEW-PRO\tools\g2gw\gateway_server.py --no-gui --mcp
+38796 python.exe 41.4MB start=12-27 16:11:37 cwd=C:\1\NEW-PRO\tools\g2gw
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe -u C:\1\NEW-PRO\tools\g2gw\gateway_server.py --no-gui --mcp
+14916 python.exe 28.7MB start=12-28 13:02:38 cwd=c:\1\Instagram
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+28084 python.exe 4.1MB start=12-28 13:02:38 cwd=c:\1\Instagram
+  C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+30200 python.exe 20.3MB start=12-28 13:02:38 cwd=c:\1\Instagram
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+33148 python.exe 4.1MB start=12-28 13:02:38 cwd=c:\1\Instagram
+  C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+36044 python.exe 14.5MB start=12-29 11:18:12 cwd=C:\Users\HID\AppData\Local\Perplexity\NativeMessagingHosts
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\radar\nmh_stub.py chrome-extension://npclhjbddhklpbnacpjloidibaggcgon/ --parent-window=0
+14812 python.exe 129.9MB start=12-29 11:18:21 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\workspace-mcp.exe
+21912 python.exe 5.0MB start=12-29 11:18:21 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\workspace-mcp.exe
+22292 python.exe 129.9MB start=12-29 11:18:49 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\workspace-mcp.exe
+29484 python.exe 5.0MB start=12-29 11:18:49 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\workspace-mcp.exe
+19828 python.exe 4.9MB start=12-29 11:19:58 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\workspace-mcp.exe
+27176 python.exe 129.6MB start=12-29 11:19:58 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\workspace-mcp.exe
+10476 python.exe 105.8MB start=12-29 11:20:11 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\radar\gauth_flow_child.py
+16808 python.exe 4.2MB start=12-29 11:20:11 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\python.exe C:\1\NEW-PRO\radar\gauth_flow_child.py
+17396 python.exe 129.9MB start=12-29 11:23:43 cwd=C:\1\NEW-PRO\radar\output\devin_probe
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\workspace-mcp.exe
+32784 python.exe 4.9MB start=12-29 11:23:43 cwd=C:\1\NEW-PRO\radar\output\devin_probe
+  C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\7r-JP2TXVtAUybkH\Scripts\workspace-mcp.exe
+25384 python.exe 19.7MB start=12-29 11:24:03 cwd=C:\1\NEW-PRO\radar\builds\u8243004865
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe -
+11684 pythonw.exe 1.5MB start=12-21 21:11:09 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\publish_queue.py
+35544 pythonw.exe 21.6MB start=12-21 21:11:10 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\watch_ws.py
+38532 pythonw.exe 1.6MB start=12-21 21:11:11 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\ig_rest.py
+27480 pythonw.exe 14.9MB start=12-21 21:11:12 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\easybiz_bot.py
+33424 pythonw.exe 5.3MB start=12-22 02:33:29 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\easybiz_app/app.py
+23164 pythonw.exe 16.1MB start=12-22 14:28:45 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\bot.py
+31080 pythonw.exe 2.8MB start=12-24 15:10:04 cwd=C:\1\Бухгалтерия
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\Бухгалтерия\buh_service.py
+22820 pythonw.exe 22.0MB start=12-25 16:03:11 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\tools\devin_voice_server.py
+30464 pythonw.exe 19.9MB start=12-27 01:08:31 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\aimax\alina_daemon.py
+29348 pythonw.exe 8.0MB start=12-27 01:14:33 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\swarm_proxy.py
+34980 pythonw.exe 42.9MB start=12-27 11:33:30 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\devin_bridge.py
+36164 pythonw.exe 23.5MB start=12-27 11:47:00 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\gauth_listener.py
+14056 pythonw.exe 15.2MB start=12-27 11:59:33 cwd=C:\Windows\System32
+  pythonw C:\Users\HID\Tools\graphicle\serve_watchdog.py
+22600 pythonw.exe 10.5MB start=12-27 11:59:44 cwd=C:\1\Instagram
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe C:\Users\HID\Tools\graphicle\serve_watchdog.py
+32692 pythonw.exe 25.1MB start=12-27 11:59:44 cwd=C:\1\Instagram\agent\scripts
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u agent_watchdog.py
+16312 pythonw.exe 10.9MB start=12-27 16:11:37 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\g2_gateway.py
+28668 pythonw.exe 2.5MB start=12-27 17:07:11 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\even_tunnel.py
+13148 pythonw.exe 22.4MB start=12-27 17:46:23 cwd=C:\1\NEW-PRO
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\even_terminal_bridge.py
+35728 pythonw.exe 27.1MB start=12-27 17:49:01 cwd=C:\WINDOWS\system32
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe C:\1\NEW-PRO\radar\watchdog.py
+33288 pythonw.exe 21.5MB start=12-28 17:25:30 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\alina_maxbot.py
+15600 pythonw.exe 23.1MB start=12-28 19:40:10 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\user_worker.py
+11668 pythonw.exe 1430.4MB start=12-29 10:55:37 cwd=C:\1\NEW-PRO\radar
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u glasses_relay.py
+17704 pythonw.exe 823.2MB start=12-29 10:56:21 cwd=C:\1\Instagram\agent\ComfyUI\alina_media\scripts
+  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u alina_voice_server.py --port 8770
