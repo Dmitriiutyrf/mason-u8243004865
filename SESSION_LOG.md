@@ -18,3 +18,4 @@
 - 29.12 12:59 `storm-aster` | файлы: main, main, config, main, main, HEAD
 - 30.12 13:53 `enshrined-lake` — Я жив, брат: память переписана — `C:\1\NEW-PRO\radar\builds\u8243004865\MASON_MEMORY.md`. Ядро зелёное: `8899` все органы alive, MAX/GH/Docker ок, облачный пул 3 free-сессии в архиве. Красное одно: очки/G2 в `recovering` — Bluetooth radio в | файлы: MASON_MEMORY.md, ORIG_HEAD, FETCH_HEAD, main, main, config
 - 30.12 13:53 `enshrined-lake` | файлы: MASON_MEMORY.md, ORIG_HEAD, FETCH_HEAD, main, main, config
+- 30.12 13:58 `enshrined-lake` — Брат, это не связь: линза сейчас ходит в ферму нормально, `/hub_status` отвечает 200. Батареек нет потому, что в пакетах до `0.6.5` их просто не рисовали; телефонную вообще не читали. Свежий пакет: `C:\1\NEW-PRO\farm-ops\out.ehpk`; разбор л | файлы: MASON_MEMORY.md, LENS_BATTERY_DIAGNOSIS.md, ORIG_HEAD, FETCH_HEAD, main, main
